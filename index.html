@@ -4,44 +4,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Início | Meu primeiro site</title>
+    <title>MoreJobs | Encontre sua oportunidade</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <!-- Menu de navegação -->
     <header>
-        <h1> Meu Primeiro Site</h1>
+        <nav class="menu">
+            <a href="index.html" class="logo">MoreJobs</a>
 
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="sobre.html">Sobre</a>
-            <a href="contato.html">Contato</a>
+            <ul>
+                <li><a href="index.html" class="ativo">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
+    <!-- Apresentação -->
     <main>
-        <section class="cartao">
-            <h2>Meu Primeiro Site</h2></h2>
 
-            <p>Estou aprendendo a criar páginas com HTML e CSS.</p>
+        <section class="apresentacao">
+            <h1>Encontre sua próxima oportunidade!</h1>
 
-            <h2>O que estou estudando</h2>
+            <p>
+                A MoreJobs conecta pessoas às oportunidades de emprego.
+                Descubra vagas e dê o próximo passo na sua carreira.
+            </p>
 
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Git</li>
-            </ul>
-
-            <a class="botao" href="sobre.html">
-                Conheça meu perfil
-            </a>
+            <a href="#vagas" class="botao">Explorar vagas</a>
         </section>
+
+        <!-- Pesquisa de vagas -->
+        <section class="pesquisa">
+            <h2>Encontre uma vaga</h2>
+
+            <input
+                type="search"
+                id="pesquisaVaga"
+                placeholder="Digite o nome da vaga ou empresa..."
+                aria-label="Pesquisar vagas"
+            >
+        </section>
+
+        <!-- Lista de oportunidades -->
+        <section class="vagas" id="vagas">
+
+            <h2>Oportunidades disponíveis</h2>
+
+            <div class="lista-vagas">
+
+                <article class="vaga" data-search="auxiliar administrativo empresa alfa administrativo escritório">
+                    <h3>Auxiliar Administrativo</h3>
+                    <p><strong>Empresa:</strong> Empresa Alfa</p>
+                    <p><strong>Local:</strong> Goiânia - GO</p>
+                    <p><strong>Modalidade:</strong> Presencial</p>
+
+                    <a href="contato.html" class="botao-vaga">
+                        Tenho interesse
+                    </a>
+                </article>
+
+                <article class="vaga" data-search="desenvolvedor junior tecnologia empresa beta programação informática">
+                    <h3>Desenvolvedor Júnior</h3>
+                    <p><strong>Empresa:</strong> Empresa Beta</p>
+                    <p><strong>Local:</strong> Goiânia - GO</p>
+                    <p><strong>Modalidade:</strong> Híbrido</p>
+
+                    <a href="contato.html" class="botao-vaga">
+                        Tenho interesse
+                    </a>
+                </article>
+
+                <article class="vaga" data-search="jovem aprendiz empresa gama administrativo atendimento">
+                    <h3>Jovem Aprendiz</h3>
+                    <p><strong>Empresa:</strong> Empresa Gama</p>
+                    <p><strong>Local:</strong> Aparecida de Goiânia - GO</p>
+                    <p><strong>Modalidade:</strong> Presencial</p>
+
+                    <a href="contato.html" class="botao-vaga">
+                        Tenho interesse
+                    </a>
+                </article>
+
+            </div>
+
+            <p id="mensagemVazia" hidden>
+                Nenhuma vaga encontrada.
+            </p>
+
+        </section>
+
     </main>
 
+    <!-- Rodapé -->
     <footer>
-        <p>Projeto de aprendizagem de desenvolvimento web</p>
+        <p>&copy; 2026 MoreJobs - Projeto acadêmico.</p>
     </footer>
+
+    <!-- Pesquisa funcional -->
+    <script>
+        const campoPesquisa = document.getElementById("pesquisaVaga");
+        const vagas = document.querySelectorAll(".vaga");
+        const mensagemVazia = document.getElementById("mensagemVazia");
+
+        campoPesquisa.addEventListener("input", function () {
+            const pesquisa = campoPesquisa.value.toLowerCase().trim();
+            let encontradas = 0;
+
+            vagas.forEach(function (vaga) {
+                const conteudo = vaga.dataset.search.toLowerCase();
+
+                if (conteudo.includes(pesquisa)) {
+                    vaga.style.display = "block";
+                    encontradas++;
+                } else {
+                    vaga.style.display = "none";
+                }
+            });
+
+            mensagemVazia.hidden = encontradas !== 0;
+        });
+    </script>
 
 </body>
 </html>
