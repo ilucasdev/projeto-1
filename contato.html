@@ -4,48 +4,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato | Meu Primeiro Site</title>
+
+    <title>Contato | MoreJobs</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <!-- Menu de navegação -->
     <header>
-        <h1>Meu Primeiro Site</h1>
+        <nav class="menu">
+            <a href="index.html" class="logo">MoreJobs</a>
 
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="sobre.html">Sobre</a>
-            <a href="contato.html" aria-current="page">Contato</a>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section class="cartao">
 
-            <h2>Contato</h2>
-
-            <p>Entre em contato pelo e-mail:</p>
-
-            <p>
-                <a href="mailto:aluno@example.com">
-                    Enviar e-mail
-                </a>
-            </p>
+        <!-- Apresentação -->
+        <section class="apresentacao">
+            <h1>Entre em contato</h1>
 
             <p>
-                <a href="https://github.com/SEU_USUARIO">
-                    Meu GitHub
-                </a>
+                Tem alguma dúvida ou sugestão?
+                Envie uma mensagem para a equipe MoreJobs.
             </p>
+        </section>
 
-            <a href="index.html">Voltar ao início</a>
+        <!-- Informações de contato -->
+        <section class="contato-container">
+
+            <div class="informacoes-contato">
+                <h2>Fale conosco</h2>
+
+                <p>
+                    Estamos disponíveis para receber dúvidas,
+                    sugestões e opiniões sobre nossa plataforma.
+                </p>
+
+                <p><strong>Plataforma:</strong> MoreJobs</p>
+
+                <p><strong>E-mail:</strong> contato@morejobs.com.br</p>
+
+                <p><strong>Localização:</strong> Goiânia - GO</p>
+            </div>
+
+            <!-- Formulário -->
+            <div class="formulario-contato">
+
+                <h2>Envie sua mensagem</h2>
+
+                <form id="formContato">
+
+                    <label for="nome">Nome:</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+
+                    <label for="email">E-mail:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="5"
+                        placeholder="Escreva sua mensagem"
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="botao-enviar">
+                        Enviar mensagem
+                    </button>
+
+                </form>
+
+                <p id="retornoFormulario" role="status"></p>
+
+            </div>
 
         </section>
+
     </main>
 
+    <!-- Rodapé -->
     <footer>
-        <p>Projeto de aprendizagem de desenvolvimento web</p>
+        <p>&copy; 2026 MoreJobs - Projeto acadêmico.</p>
     </footer>
+
+    <!-- Demonstração do formulário -->
+    <script>
+        const formulario = document.getElementById("formContato");
+        const retorno = document.getElementById("retornoFormulario");
+
+        formulario.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            retorno.textContent =
+                "Mensagem enviada com sucesso! (Demonstração acadêmica)";
+
+            formulario.reset();
+        });
+    </script>
 
 </body>
 </html>
