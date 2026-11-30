@@ -4,43 +4,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre | Meu Primeiro Site</title>
+
+    <title>Sobre | MoreJobs</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <!-- Menu de navegação -->
     <header>
-        <h1>Meu Primeiro Site</h1>
+        <nav class="menu">
+            <a href="index.html" class="logo">MoreJobs</a>
 
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="sobre.html" aria-current="page">Sobre</a>
-            <a href="contato.html">Contato</a>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html" class="ativo">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section class="cartao">
 
-            <h2>Sobre mim</h2>
+        <!-- Apresentação -->
+        <section class="apresentacao">
+            <h1>Sobre a MoreJobs</h1>
 
-            <p>Meu nome é Lucas e estou aprendendo desenvolvimento web.</p>
+            <p>
+                Somos uma plataforma fictícia criada com o objetivo
+                de aproximar profissionais e empresas, facilitando
+                o acesso às oportunidades de emprego.
+            </p>
+        </section>
 
-            <h2>Meus objetivos</h2>
+        <!-- História e objetivo -->
+        <section class="vagas">
 
-            <ol>
-                <li>Aprender HTML</li>
-                <li>Estilizar páginas com CSS</li>
-                <li>Compartilhar projetos pelo GitHub</li>
+            <h2>Nosso objetivo</h2>
+
+            <p>
+                A MoreJobs surgiu como um projeto acadêmico que busca
+                representar uma plataforma de oportunidades profissionais.
+                Nossa proposta é tornar a busca por emprego mais simples,
+                organizada e acessível.
+            </p>
+
+            <h2>Benefícios da plataforma</h2>
+
+            <!-- Lista não ordenada -->
+            <ul class="lista-beneficios">
+                <li>Consulta de oportunidades de emprego.</li>
+                <li>Pesquisa por nome de vaga ou empresa.</li>
+                <li>Visualização de informações sobre as oportunidades.</li>
+                <li>Navegação simples e intuitiva.</li>
+            </ul>
+
+            <h2>Como encontrar uma oportunidade?</h2>
+
+            <!-- Lista numerada -->
+            <ol class="lista-etapas">
+                <li>Acesse a página inicial da MoreJobs.</li>
+                <li>Digite o nome da vaga desejada na pesquisa.</li>
+                <li>Confira as oportunidades disponíveis.</li>
+                <li>Selecione uma vaga para demonstrar seu interesse.</li>
             </ol>
 
-            <a href="index.html">Voltar ao início</a>
-
         </section>
+
     </main>
 
+    <!-- Rodapé -->
     <footer>
-        <p>Projeto de aprendizagem de desenvolvimento web</p>
+        <p>&copy; 2026 MoreJobs - Projeto acadêmico.</p>
     </footer>
 
 </body>
