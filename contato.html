@@ -11,7 +11,6 @@
 </head>
 <body>
 
-    <!-- Menu de navegação -->
     <header>
         <nav class="menu">
             <a href="index.html" class="logo">MoreJobs</a>
@@ -26,7 +25,6 @@
 
     <main>
 
-        <!-- Apresentação -->
         <section class="apresentacao">
             <h1>Entre em contato</h1>
 
@@ -36,7 +34,6 @@
             </p>
         </section>
 
-        <!-- Informações de contato -->
         <section class="contato-container">
 
             <div class="informacoes-contato">
@@ -48,13 +45,10 @@
                 </p>
 
                 <p><strong>Plataforma:</strong> MoreJobs</p>
-
                 <p><strong>E-mail:</strong> contato@morejobs.com.br</p>
-
                 <p><strong>Localização:</strong> Goiânia - GO</p>
             </div>
 
-            <!-- Formulário -->
             <div class="formulario-contato">
 
                 <h2>Envie sua mensagem</h2>
@@ -62,31 +56,17 @@
                 <form id="formContato">
 
                     <label for="nome">Nome:</label>
-                    <input
-                        type="text"
-                        id="nome"
-                        name="nome"
-                        placeholder="Digite seu nome"
-                        required
-                    >
+                    <input type="text" id="nome" name="nome"
+                        placeholder="Digite seu nome" required>
 
                     <label for="email">E-mail:</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Digite seu e-mail"
-                        required
-                    >
+                    <input type="email" id="email" name="email"
+                        placeholder="Digite seu e-mail" required>
 
                     <label for="mensagem">Mensagem:</label>
-                    <textarea
-                        id="mensagem"
-                        name="mensagem"
-                        rows="5"
-                        placeholder="Escreva sua mensagem"
-                        required
-                    ></textarea>
+                    <textarea id="mensagem" name="mensagem"
+                        rows="5" placeholder="Escreva sua mensagem"
+                        required></textarea>
 
                     <button type="submit" class="botao-enviar">
                         Enviar mensagem
@@ -102,23 +82,22 @@
 
     </main>
 
-    <!-- Rodapé -->
     <footer>
         <p>&copy; 2026 MoreJobs - Projeto acadêmico.</p>
     </footer>
 
-    <!-- Demonstração do formulário -->
     <script>
         const formulario = document.getElementById("formContato");
         const retorno = document.getElementById("retornoFormulario");
 
         formulario.addEventListener("submit", function(event) {
+
             event.preventDefault();
 
-            retorno.textContent =
-                "Mensagem enviada com sucesso! (Demonstração acadêmica)";
+            retorno.textContent = "Mensagem enviada com sucesso! (Demonstração acadêmica)";
 
             formulario.reset();
+
         });
     </script>
 
