@@ -191,4 +191,84 @@ footer {
     padding-left: 5px;
 }
 
+/* Página de contato */
+.contato-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.informacoes-contato,
+.formulario-contato {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.informacoes-contato h2,
+.formulario-contato h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.informacoes-contato p {
+    margin-bottom: 15px;
+}
+
+.formulario-contato form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-contato label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario-contato textarea {
+    resize: vertical;
+}
+
+.botao-enviar {
+    margin-top: 18px;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.botao-enviar:hover {
+    background-color: #1d4ed8;
+}
+
+#retornoFormulario {
+    margin-top: 15px;
+    color: #15803d;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 700px) {
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
+}
+
 }
