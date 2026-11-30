@@ -178,4 +178,17 @@ footer {
     .lista-vagas {
         grid-template-columns: 1fr;
     }
+    
+/* Listas da página Sobre */
+.lista-beneficios,
+.lista-etapas {
+    margin: 15px 0 30px 25px;
+}
+
+.lista-beneficios li,
+.lista-etapas li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
 }
